@@ -1,0 +1,10 @@
+/home/archer/.config/nixpkgs/overlays
+/home/archer/.config/nixpkgs/overlays.nix
+/home/archer/Projects/Projects/Python/hello-git/.devenv/bootstrap/bootstrapLib.nix
+/home/archer/Projects/Projects/Python/hello-git/.devenv/bootstrap/default.nix
+/home/archer/Projects/Projects/Python/hello-git/.devenv/bootstrap/resolve-lock.nix
+/home/archer/Projects/Projects/Python/hello-git/.env
+/home/archer/Projects/Projects/Python/hello-git/devenv.local.nix
+/home/archer/Projects/Projects/Python/hello-git/devenv.lock
+/home/archer/Projects/Projects/Python/hello-git/devenv.nix
+/run/user/1000/devenv-9506e61/processes/native-manager.pid
