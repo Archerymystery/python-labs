@@ -2,9 +2,9 @@
 ![](.github/1.png)
 # Результат 
 ## 4.1
-![](task_4.1.png)
+![](task_4_1.png)
 ## 4.2
-![](task_4.2.png)
+![](task_4_2.png)
 ## 4.3
 ![](test.png)
 
